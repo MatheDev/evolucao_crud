@@ -11,5 +11,7 @@ $conection = pg_connect($info_string) or
 die ("Não foi possível conectar ao banco");
 echo "Conectado com sucesso!";
 
-pg_close($conection) or die ("Não foi possível desconectar");
-echo "Desconectado com sucesso";
+pg_query($conection, "SET search_path TO public;");
+
+// pg_close($conection) or die ("Não foi possível desconectar");
+// echo "Desconectado com sucesso";

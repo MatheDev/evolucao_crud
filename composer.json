@@ -1,0 +1,15 @@
+{
+    "name": "matheustomaz/cad-veiculos",
+    "autoload": {
+        "psr-4": {
+            "Matheustomaz\\CadVeiculos\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Matheus Tomaz",
+            "email": "matheusdeveloperr@gmail.com"
+        }
+    ],
+    "require": {}
+}
